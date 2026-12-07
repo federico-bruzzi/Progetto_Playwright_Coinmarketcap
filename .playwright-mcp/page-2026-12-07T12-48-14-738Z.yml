@@ -1,0 +1,1914 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e11]:
+        - link "Go to homepage" [ref=e15] [cursor=pointer]:
+          - /url: /
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - link "Markets":
+                    - /url: /
+                - generic:
+                  - link "Dashboards":
+                    - /url: /charts/
+                - generic:
+                  - link "DexScan":
+                    - /url: https://dex.coinmarketcap.com/token/all/
+                - generic:
+                  - link "Exchanges":
+                    - /url: /rankings/exchanges/
+                - generic:
+                  - link "Pulse":
+                    - /url: /community/
+                - generic:
+                  - link "API":
+                    - /url: /api/
+      - generic [ref=e27]:
+        - generic "Scrollable content area" [ref=e28]:
+          - tablist [ref=e33]:
+            - tab "Top" [selected] [ref=e34] [cursor=pointer]
+            - tab "Trending" [ref=e37] [cursor=pointer]
+            - tab "Watchlist" [ref=e40] [cursor=pointer]
+            - tab [ref=e43] [cursor=pointer]:
+              - link "Stonks" [ref=e46]:
+                - /url: /stonks/?type=stock-tokens
+            - tab [ref=e49] [cursor=pointer]:
+              - link "RWA" [ref=e52]:
+                - /url: /real-world-assets/
+            - tab [ref=e53] [cursor=pointer]:
+              - link "Derivatives" [ref=e56]:
+                - /url: /derivatives/
+            - tab [ref=e57] [cursor=pointer]:
+              - link "Prediction Markets" [ref=e60]:
+                - /url: /prediction-markets/
+            - tab "Most Visited" [ref=e63] [cursor=pointer]
+            - tab "New" [ref=e66] [cursor=pointer]
+            - tab "Gainers" [ref=e69] [cursor=pointer]
+            - tab [ref=e72] [cursor=pointer]:
+              - link "🔥 bStocks" [ref=e76]:
+                - /url: /real-world-assets/?type=all-tokens&issuer_id=6a2aed5097c45356b1a5f710
+            - tab "More" [ref=e77] [cursor=pointer]
+          - generic "Scroll right" [ref=e86] [cursor=pointer]
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: Market cap
+            - generic [ref=e93]:
+              - generic [ref=e94]: $1.72T
+              - paragraph [ref=e96]: 0.86%
+          - generic [ref=e99]:
+            - generic [ref=e100]: CMC20
+            - generic [ref=e101]:
+              - generic [ref=e102]: $98.62
+              - paragraph [ref=e104]: 0.08%
+          - generic [ref=e107]:
+            - generic [ref=e108]: Liquidations (24h)
+            - generic [ref=e109]:
+              - generic [ref=e110]: $484.71M
+              - paragraph [ref=e112]: 59.39%
+          - generic [ref=e115]:
+            - generic [ref=e116]: Fear & Greed
+            - generic [ref=e117]: "3"
+        - generic [ref=e136]:
+          - link "New Try Agentic Charts" [ref=e138] [cursor=pointer]:
+            - /url: /cmc-ai/agentic-charts/
+            - generic [ref=e139]:
+              - generic [ref=e140]: New
+              - generic [ref=e146]: Try Agentic Charts
+          - button "New Top News" [ref=e148] [cursor=pointer]:
+            - generic [ref=e149]: New
+            - generic [ref=e153]: Top News
+          - generic [ref=e154]: Add AI alert
+          - generic [ref=e164]: 65 dormant BTC wallets reactivate 3,250 BTC
+          - generic [ref=e171]: Why is the market up today?
+          - generic [ref=e178]: Are altcoins outperforming Bitcoin?
+          - generic [ref=e185]: What are the trending narratives?
+          - generic [ref=e192]: What cryptos are showing bullish momentum?
+          - generic [ref=e199]: What upcoming events may impact crypto?
+          - generic [ref=e206]: What is the market sentiment?
+          - generic [ref=e213]: What are KOLs discussing?
+        - generic "Scrollable content area" [ref=e224]:
+          - generic [ref=e226]:
+            - generic "Scrollable content area" [ref=e227]:
+              - tablist [ref=e233]:
+                - tab "All Networks" [selected] [ref=e234] [cursor=pointer]
+                - tab "BSC BSC" [ref=e245] [cursor=pointer]:
+                  - generic [ref=e249]:
+                    - img "BSC" [ref=e253]
+                    - generic [ref=e254]: BSC
+                - tab "Solana Solana" [ref=e255] [cursor=pointer]:
+                  - generic [ref=e259]:
+                    - img "Solana" [ref=e263]
+                    - generic [ref=e264]: Solana
+                - tab "Base Base" [ref=e265] [cursor=pointer]:
+                  - generic [ref=e269]:
+                    - img "Base" [ref=e273]
+                    - generic [ref=e274]: Base
+                - tab "Ethereum Ethereum" [ref=e275] [cursor=pointer]:
+                  - generic [ref=e280]:
+                    - img "Ethereum" [ref=e284]
+                    - generic [ref=e285]: Ethereum
+                - tab "More" [ref=e286] [cursor=pointer]
+            - generic [ref=e294]:
+              - button "Filters" [ref=e296]
+              - button "Columns" [ref=e302]
+        - table [ref=e313]:
+          - rowgroup [ref=e327]:
+            - row [ref=e328]:
+              - columnheader [ref=e329]
+              - columnheader "#" [ref=e330]:
+                - paragraph [ref=e332]: "#"
+              - columnheader "Name" [ref=e333]:
+                - button [ref=e335] [cursor=pointer]:
+                  - paragraph [ref=e336]: Name
+              - columnheader "Price" [ref=e344]:
+                - button [ref=e346] [cursor=pointer]:
+                  - paragraph [ref=e347]: Price
+              - columnheader "1h %" [ref=e355]:
+                - button [ref=e357] [cursor=pointer]:
+                  - paragraph [ref=e358]: 1h %
+              - columnheader "24h %" [ref=e366]:
+                - button [ref=e368] [cursor=pointer]:
+                  - paragraph [ref=e369]: 24h %
+              - columnheader "7d %" [ref=e377]:
+                - button [ref=e379] [cursor=pointer]:
+                  - paragraph [ref=e380]: 7d %
+              - columnheader "Market Cap" [ref=e388]:
+                - button [ref=e393] [cursor=pointer]:
+                  - paragraph [ref=e394]: Market Cap
+              - columnheader "Volume(24h)" [ref=e402]:
+                - button [ref=e407] [cursor=pointer]:
+                  - paragraph [ref=e408]: Volume(24h)
+              - columnheader "Circulating Supply" [ref=e416]:
+                - button [ref=e421] [cursor=pointer]:
+                  - paragraph [ref=e422]: Circulating Supply
+              - columnheader "Sentiment" [ref=e430]:
+                - generic [ref=e431]:
+                  - generic [ref=e434] [cursor=pointer]
+                  - button [ref=e437] [cursor=pointer]:
+                    - paragraph [ref=e438]: Sentiment
+              - columnheader "7d Price%" [ref=e446]:
+                - paragraph [ref=e447]: 7d Price%
+          - rowgroup [ref=e448]:
+            - row [ref=e449] [cursor=pointer]:
+              - cell [ref=e450]
+              - cell [ref=e454]:
+                - paragraph [ref=e455]: "1"
+              - cell [ref=e456]:
+                - link [ref=e459]:
+                  - /url: /currencies/bitcoin/
+                  - generic [ref=e460]:
+                    - img "BTC logo" [ref=e461]
+                    - generic [ref=e463]:
+                      - paragraph [ref=e464]: Bitcoin
+                      - paragraph [ref=e466]: BTC
+              - cell "$46,858.98" [ref=e467]
+              - cell "H 1.89%" [ref=e469]:
+                - generic [ref=e470]:
+                  - generic [ref=e471]: H
+                  - text: 1.89%
+              - cell "H 0.27%" [ref=e472]:
+                - generic [ref=e473]:
+                  - generic [ref=e474]: H
+                  - text: 0.27%
+              - cell "H 21.04%" [ref=e475]:
+                - generic [ref=e476]:
+                  - generic [ref=e477]: H
+                  - text: 21.04%
+              - cell "$943.95B" [ref=e478]
+              - cell [ref=e483]:
+                - link "$44.97B" [ref=e485]:
+                  - /url: /currencies/bitcoin/#markets
+              - cell "20.11M BTC" [ref=e489]
+              - cell "Neutral" [ref=e495]
+              - cell [ref=e508]:
+                - img "bitcoin-7d-price-graph" [ref=e509]
+            - row [ref=e510] [cursor=pointer]:
+              - cell [ref=e511]
+              - cell [ref=e515]:
+                - paragraph [ref=e516]: "2"
+              - cell [ref=e517]:
+                - link [ref=e520]:
+                  - /url: /currencies/ethereum/
+                  - generic [ref=e521]:
+                    - img "ETH logo" [ref=e522]
+                    - generic [ref=e524]:
+                      - paragraph [ref=e525]: Ethereum
+                      - paragraph [ref=e527]: ETH
+              - cell "$1,461.96" [ref=e528]
+              - cell "H 1.45%" [ref=e530]:
+                - generic [ref=e531]:
+                  - generic [ref=e532]: H
+                  - text: 1.45%
+              - cell "K 1.09%" [ref=e533]:
+                - generic [ref=e534]:
+                  - generic [ref=e535]: K
+                  - text: 1.09%
+              - cell "H 11.67%" [ref=e536]:
+                - generic [ref=e537]:
+                  - generic [ref=e538]: H
+                  - text: 11.67%
+              - cell "$178.79B" [ref=e539]
+              - cell [ref=e544]:
+                - link "$14.55B" [ref=e546]:
+                  - /url: /currencies/ethereum/#markets
+              - cell "122.28M ETH" [ref=e550]
+              - cell "Neutral" [ref=e554]
+              - cell [ref=e567]:
+                - img "ethereum-7d-price-graph" [ref=e568]
+            - row [ref=e569] [cursor=pointer]:
+              - cell [ref=e570]
+              - cell [ref=e574]:
+                - paragraph [ref=e575]: "3"
+              - cell [ref=e576]:
+                - link [ref=e579]:
+                  - /url: /currencies/tether/
+                  - generic [ref=e580]:
+                    - img "USDT logo" [ref=e581]
+                    - generic [ref=e583]:
+                      - paragraph [ref=e584]: Tether
+                      - paragraph [ref=e586]: USDT
+              - cell "$0.9992" [ref=e587]
+              - cell "H 0.01%" [ref=e589]:
+                - generic [ref=e590]:
+                  - generic [ref=e591]: H
+                  - text: 0.01%
+              - cell "K 0.03%" [ref=e592]:
+                - generic [ref=e593]:
+                  - generic [ref=e594]: K
+                  - text: 0.03%
+              - cell "K 0.06%" [ref=e595]:
+                - generic [ref=e596]:
+                  - generic [ref=e597]: K
+                  - text: 0.06%
+              - cell "$172.54B" [ref=e598]
+              - cell [ref=e603]:
+                - link "$71.59B" [ref=e605]:
+                  - /url: /currencies/tether/#markets
+              - cell "172.67B USDT" [ref=e609]
+              - cell "-1.31" [ref=e613]
+              - cell [ref=e628]:
+                - img "tether-7d-price-graph" [ref=e629]
+            - row [ref=e630] [cursor=pointer]:
+              - cell [ref=e631]
+              - cell [ref=e635]:
+                - paragraph [ref=e636]: "4"
+              - cell [ref=e637]:
+                - link [ref=e640]:
+                  - /url: /currencies/usd-coin/
+                  - generic [ref=e641]:
+                    - img "USDC logo" [ref=e642]
+                    - generic [ref=e644]:
+                      - paragraph [ref=e645]: USDC
+                      - paragraph [ref=e647]: USDC
+              - cell "$0.9998" [ref=e648]
+              - cell "K 0.00%" [ref=e650]:
+                - generic [ref=e651]:
+                  - generic [ref=e652]: K
+                  - text: 0.00%
+              - cell "K 0.00%" [ref=e653]:
+                - generic [ref=e654]:
+                  - generic [ref=e655]: K
+                  - text: 0.00%
+              - cell "K 0.00%" [ref=e656]:
+                - generic [ref=e657]:
+                  - generic [ref=e658]: K
+                  - text: 0.00%
+              - cell "$69.1B" [ref=e659]
+              - cell [ref=e664]:
+                - link "$16.46B" [ref=e666]:
+                  - /url: /currencies/usd-coin/#markets
+              - cell "69.12B USDC" [ref=e670]
+              - cell "3.79" [ref=e674]
+              - cell [ref=e689]:
+                - img "usd-coin-7d-price-graph" [ref=e690]
+            - row [ref=e691] [cursor=pointer]:
+              - cell [ref=e692]
+              - cell [ref=e696]:
+                - paragraph [ref=e697]: "5"
+              - cell [ref=e698]:
+                - link [ref=e701]:
+                  - /url: /currencies/bnb/
+                  - generic [ref=e702]:
+                    - img "BNB logo" [ref=e703]
+                    - generic [ref=e705]:
+                      - paragraph [ref=e706]: BNB
+                      - paragraph [ref=e708]: BNB
+              - cell "$452.12" [ref=e709]
+              - cell "H 1.20%" [ref=e711]:
+                - generic [ref=e712]:
+                  - generic [ref=e713]: H
+                  - text: 1.20%
+              - cell "H 1.42%" [ref=e714]:
+                - generic [ref=e715]:
+                  - generic [ref=e716]: H
+                  - text: 1.42%
+              - cell "H 17.94%" [ref=e717]:
+                - generic [ref=e718]:
+                  - generic [ref=e719]: H
+                  - text: 17.94%
+              - cell "$59.45B" [ref=e720]
+              - cell [ref=e725]:
+                - link "$1.16B" [ref=e727]:
+                  - /url: /currencies/bnb/#markets
+              - cell "131.5M BNB" [ref=e731]
+              - cell "1.28" [ref=e735]
+              - cell [ref=e750]:
+                - img "bnb-7d-price-graph" [ref=e751]
+            - row [ref=e752] [cursor=pointer]:
+              - cell [ref=e753]
+              - cell [ref=e757]:
+                - paragraph [ref=e758]: "6"
+              - cell [ref=e759]:
+                - link [ref=e762]:
+                  - /url: /currencies/xrp/
+                  - generic [ref=e763]:
+                    - img "XRP logo" [ref=e764]
+                    - generic [ref=e766]:
+                      - paragraph [ref=e767]: XRP
+                      - paragraph [ref=e769]: XRP
+              - cell "$0.7949" [ref=e770]
+              - cell "H 1.12%" [ref=e772]:
+                - generic [ref=e773]:
+                  - generic [ref=e774]: H
+                  - text: 1.12%
+              - cell "K 2.39%" [ref=e775]:
+                - generic [ref=e776]:
+                  - generic [ref=e777]: K
+                  - text: 2.39%
+              - cell "H 15.19%" [ref=e778]:
+                - generic [ref=e779]:
+                  - generic [ref=e780]: H
+                  - text: 15.19%
+              - cell "$50.49B" [ref=e781]
+              - cell [ref=e786]:
+                - link "$2.52B" [ref=e788]:
+                  - /url: /currencies/xrp/#markets
+              - cell "63.51B XRP" [ref=e792]
+              - cell "1.89" [ref=e798]
+              - cell [ref=e813]:
+                - img "xrp-7d-price-graph" [ref=e814]
+            - row [ref=e815] [cursor=pointer]:
+              - cell [ref=e816]
+              - cell [ref=e820]:
+                - paragraph [ref=e821]: "7"
+              - cell [ref=e822]:
+                - link [ref=e825]:
+                  - /url: /currencies/solana/
+                  - generic [ref=e826]:
+                    - img "SOL logo" [ref=e827]
+                    - generic [ref=e829]:
+                      - paragraph [ref=e830]: Solana
+                      - paragraph [ref=e832]: SOL
+              - cell "$61.80" [ref=e833]
+              - cell "H 0.71%" [ref=e835]:
+                - generic [ref=e836]:
+                  - generic [ref=e837]: H
+                  - text: 0.71%
+              - cell "K 0.31%" [ref=e838]:
+                - generic [ref=e839]:
+                  - generic [ref=e840]: K
+                  - text: 0.31%
+              - cell "H 13.17%" [ref=e841]:
+                - generic [ref=e842]:
+                  - generic [ref=e843]: H
+                  - text: 13.17%
+              - cell "$36.69B" [ref=e844]
+              - cell [ref=e849]:
+                - link "$4.11B" [ref=e851]:
+                  - /url: /currencies/solana/#markets
+              - cell "593.75M SOL" [ref=e855]
+              - cell "1.73" [ref=e859]
+              - cell [ref=e874]:
+                - img "solana-7d-price-graph" [ref=e875]
+            - row [ref=e876] [cursor=pointer]:
+              - cell [ref=e877]
+              - cell [ref=e881]:
+                - paragraph [ref=e882]: "8"
+              - cell [ref=e883]:
+                - link [ref=e886]:
+                  - /url: /currencies/tron/
+                  - generic [ref=e887]:
+                    - img "TRX logo" [ref=e888]
+                    - generic [ref=e890]:
+                      - paragraph [ref=e891]: TRON
+                      - paragraph [ref=e893]: TRX
+              - cell "$0.2660" [ref=e894]
+              - cell "H 0.09%" [ref=e896]:
+                - generic [ref=e897]:
+                  - generic [ref=e898]: H
+                  - text: 0.09%
+              - cell "K 2.03%" [ref=e899]:
+                - generic [ref=e900]:
+                  - generic [ref=e901]: K
+                  - text: 2.03%
+              - cell "H 10.47%" [ref=e902]:
+                - generic [ref=e903]:
+                  - generic [ref=e904]: H
+                  - text: 10.47%
+              - cell "$25.29B" [ref=e905]
+              - cell [ref=e910]:
+                - link "$362.16M" [ref=e912]:
+                  - /url: /currencies/tron/#markets
+              - cell "95.07B TRX" [ref=e916]
+              - cell "3.43" [ref=e920]
+              - cell [ref=e935]:
+                - img "tron-7d-price-graph" [ref=e936]
+            - row [ref=e937] [cursor=pointer]:
+              - cell [ref=e938]
+              - cell [ref=e942]:
+                - paragraph [ref=e943]: "9"
+              - cell [ref=e944]:
+                - link [ref=e947]:
+                  - /url: /currencies/hyperliquid/
+                  - generic [ref=e948]:
+                    - img "HYPE logo" [ref=e949]
+                    - generic [ref=e951]:
+                      - paragraph [ref=e952]: Hyperliquid
+                      - paragraph [ref=e954]: HYPE
+              - cell "$60.74" [ref=e955]
+              - cell "H 1.27%" [ref=e957]:
+                - generic [ref=e958]:
+                  - generic [ref=e959]: H
+                  - text: 1.27%
+              - cell "H 3.30%" [ref=e960]:
+                - generic [ref=e961]:
+                  - generic [ref=e962]: H
+                  - text: 3.30%
+              - cell "H 7.11%" [ref=e963]:
+                - generic [ref=e964]:
+                  - generic [ref=e965]: H
+                  - text: 7.11%
+              - cell "$15.22B" [ref=e966]
+              - cell [ref=e971]:
+                - link "$1.14B" [ref=e973]:
+                  - /url: /currencies/hyperliquid/#markets
+              - cell "250.63M HYPE" [ref=e977]
+              - cell "1.97" [ref=e983]
+              - cell [ref=e998]:
+                - img "hyperliquid-7d-price-graph" [ref=e999]
+            - row [ref=e1000] [cursor=pointer]:
+              - cell [ref=e1001]
+              - cell [ref=e1005]:
+                - paragraph [ref=e1006]: "10"
+              - cell [ref=e1007]:
+                - link [ref=e1010]:
+                  - /url: /currencies/zcash/
+                  - generic [ref=e1011]:
+                    - img "ZEC logo" [ref=e1012]
+                    - generic [ref=e1014]:
+                      - paragraph [ref=e1015]: Zcash
+                      - paragraph [ref=e1017]: ZEC
+              - cell "$811.40" [ref=e1018]
+              - cell "K 0.83%" [ref=e1020]:
+                - generic [ref=e1021]:
+                  - generic [ref=e1022]: K
+                  - text: 0.83%
+              - cell "H 4.44%" [ref=e1023]:
+                - generic [ref=e1024]:
+                  - generic [ref=e1025]: H
+                  - text: 4.44%
+              - cell "K 5.97%" [ref=e1026]:
+                - generic [ref=e1027]:
+                  - generic [ref=e1028]: K
+                  - text: 5.97%
+              - cell "$13.79B" [ref=e1029]
+              - cell [ref=e1034]:
+                - link "$1.12B" [ref=e1036]:
+                  - /url: /currencies/zcash/#markets
+              - cell "17M ZEC" [ref=e1040]
+              - cell "2.64" [ref=e1046]
+              - cell [ref=e1061]:
+                - img "zcash-7d-price-graph" [ref=e1062]
+            - row [ref=e1063] [cursor=pointer]:
+              - cell [ref=e1064]
+              - cell [ref=e1068]:
+                - paragraph [ref=e1069]: "11"
+              - cell [ref=e1070]:
+                - link [ref=e1073]:
+                  - /url: /currencies/unus-sed-leo/
+                  - generic [ref=e1074]:
+                    - img "LEO logo" [ref=e1075]
+                    - generic [ref=e1077]:
+                      - paragraph [ref=e1078]: UNUS SED LEO
+                      - paragraph [ref=e1080]: LEO
+              - cell "$8.97" [ref=e1081]
+              - cell "K 0.04%" [ref=e1083]:
+                - generic [ref=e1084]:
+                  - generic [ref=e1085]: K
+                  - text: 0.04%
+              - cell "K 0.43%" [ref=e1086]:
+                - generic [ref=e1087]:
+                  - generic [ref=e1088]: K
+                  - text: 0.43%
+              - cell "H 2.03%" [ref=e1089]:
+                - generic [ref=e1090]:
+                  - generic [ref=e1091]: H
+                  - text: 2.03%
+              - cell "$8.25B" [ref=e1092]
+              - cell [ref=e1097]:
+                - link "$851.79K" [ref=e1099]:
+                  - /url: /currencies/unus-sed-leo/#markets
+              - cell "919.85M LEO" [ref=e1103]
+              - cell "6.00" [ref=e1107]
+              - cell [ref=e1122]:
+                - img "unus-sed-leo-7d-price-graph" [ref=e1123]
+            - row [ref=e1124] [cursor=pointer]:
+              - cell [ref=e1125]
+              - cell [ref=e1129]:
+                - paragraph [ref=e1130]: "12"
+              - cell [ref=e1131]:
+                - link [ref=e1134]:
+                  - /url: /currencies/dogecoin/
+                  - generic [ref=e1135]:
+                    - img "DOGE logo" [ref=e1136]
+                    - generic [ref=e1138]:
+                      - paragraph [ref=e1139]: Dogecoin
+                      - paragraph [ref=e1141]: DOGE
+              - cell "$0.04954" [ref=e1142]
+              - cell "H 1.12%" [ref=e1144]:
+                - generic [ref=e1145]:
+                  - generic [ref=e1146]: H
+                  - text: 1.12%
+              - cell "K 1.29%" [ref=e1147]:
+                - generic [ref=e1148]:
+                  - generic [ref=e1149]: K
+                  - text: 1.29%
+              - cell "H 14.60%" [ref=e1150]:
+                - generic [ref=e1151]:
+                  - generic [ref=e1152]: H
+                  - text: 14.60%
+              - cell "$7.78B" [ref=e1153]
+              - cell [ref=e1158]:
+                - link "$684.71M" [ref=e1160]:
+                  - /url: /currencies/dogecoin/#markets
+              - cell "157.05B DOGE" [ref=e1164]
+              - cell "2.23" [ref=e1168]
+              - cell [ref=e1183]:
+                - img "dogecoin-7d-price-graph" [ref=e1184]
+            - row [ref=e1185] [cursor=pointer]:
+              - cell [ref=e1186]
+              - cell [ref=e1190]:
+                - paragraph [ref=e1191]: "13"
+              - cell [ref=e1192]:
+                - link [ref=e1195]:
+                  - /url: /currencies/monero/
+                  - generic [ref=e1196]:
+                    - img "XMR logo" [ref=e1197]
+                    - generic [ref=e1199]:
+                      - paragraph [ref=e1200]: Monero
+                      - paragraph [ref=e1202]: XMR
+              - cell "$316.46" [ref=e1203]
+              - cell "K 0.39%" [ref=e1205]:
+                - generic [ref=e1206]:
+                  - generic [ref=e1207]: K
+                  - text: 0.39%
+              - cell "K 7.80%" [ref=e1208]:
+                - generic [ref=e1209]:
+                  - generic [ref=e1210]: K
+                  - text: 7.80%
+              - cell "H 18.47%" [ref=e1211]:
+                - generic [ref=e1212]:
+                  - generic [ref=e1213]: H
+                  - text: 18.47%
+              - cell "$5.96B" [ref=e1214]
+              - cell [ref=e1219]:
+                - link "$29.33M" [ref=e1221]:
+                  - /url: /currencies/monero/#markets
+              - cell "18.84M XMR" [ref=e1225]
+              - cell "1.50" [ref=e1229]
+              - cell [ref=e1244]:
+                - img "monero-7d-price-graph" [ref=e1245]
+            - row [ref=e1246] [cursor=pointer]:
+              - cell [ref=e1247]
+              - cell [ref=e1251]:
+                - paragraph [ref=e1252]: "14"
+              - cell [ref=e1253]:
+                - link [ref=e1256]:
+                  - /url: /currencies/chainlink/
+                  - generic [ref=e1257]:
+                    - img "LINK logo" [ref=e1258]
+                    - generic [ref=e1260]:
+                      - paragraph [ref=e1261]: Chainlink
+                      - paragraph [ref=e1263]: LINK
+              - cell "$7.52" [ref=e1264]
+              - cell "H 1.38%" [ref=e1266]:
+                - generic [ref=e1267]:
+                  - generic [ref=e1268]: H
+                  - text: 1.38%
+              - cell "H 1.05%" [ref=e1269]:
+                - generic [ref=e1270]:
+                  - generic [ref=e1271]: H
+                  - text: 1.05%
+              - cell "H 16.84%" [ref=e1272]:
+                - generic [ref=e1273]:
+                  - generic [ref=e1274]: H
+                  - text: 16.84%
+              - cell "$5.76B" [ref=e1275]
+              - cell [ref=e1280]:
+                - link "$257.47M" [ref=e1282]:
+                  - /url: /currencies/chainlink/#markets
+              - cell "766.84M LINK" [ref=e1286]
+              - cell "3.50" [ref=e1292]
+              - cell [ref=e1307]:
+                - img "chainlink-7d-price-graph" [ref=e1308]
+            - row [ref=e1309] [cursor=pointer]:
+              - cell [ref=e1310]
+              - cell [ref=e1314]:
+                - paragraph [ref=e1315]: "15"
+              - cell [ref=e1316]:
+                - link [ref=e1319]:
+                  - /url: /currencies/cardano/
+                  - generic [ref=e1320]:
+                    - img "ADA logo" [ref=e1321]
+                    - generic [ref=e1323]:
+                      - paragraph [ref=e1324]: Cardano
+                      - paragraph [ref=e1326]: ADA
+              - cell "$0.1305" [ref=e1327]
+              - cell "H 0.83%" [ref=e1329]:
+                - generic [ref=e1330]:
+                  - generic [ref=e1331]: H
+                  - text: 0.83%
+              - cell "K 2.22%" [ref=e1332]:
+                - generic [ref=e1333]:
+                  - generic [ref=e1334]: K
+                  - text: 2.22%
+              - cell "H 8.96%" [ref=e1335]:
+                - generic [ref=e1336]:
+                  - generic [ref=e1337]: H
+                  - text: 8.96%
+              - cell "$4.8B" [ref=e1338]
+              - cell [ref=e1343]:
+                - link "$248.79M" [ref=e1345]:
+                  - /url: /currencies/cardano/#markets
+              - cell "36.84B ADA" [ref=e1349]
+              - cell "2.54" [ref=e1355]
+              - cell [ref=e1370]:
+                - img "cardano-7d-price-graph" [ref=e1371]
+            - row [ref=e1372] [cursor=pointer]:
+              - cell [ref=e1373]
+              - cell [ref=e1377]:
+                - paragraph [ref=e1378]: "16"
+              - cell [ref=e1379]:
+                - link [ref=e1382]:
+                  - /url: /currencies/ethena-usde/
+                  - generic [ref=e1383]:
+                    - img "USDe logo" [ref=e1384]
+                    - generic [ref=e1386]:
+                      - paragraph [ref=e1387]: Ethena USDe
+                      - paragraph [ref=e1389]: USDe
+              - cell "$0.9995" [ref=e1390]
+              - cell "H 0.00%" [ref=e1392]:
+                - generic [ref=e1393]:
+                  - generic [ref=e1394]: H
+                  - text: 0.00%
+              - cell "K 0.04%" [ref=e1395]:
+                - generic [ref=e1396]:
+                  - generic [ref=e1397]: K
+                  - text: 0.04%
+              - cell "H 0.01%" [ref=e1398]:
+                - generic [ref=e1399]:
+                  - generic [ref=e1400]: H
+                  - text: 0.01%
+              - cell "$4.6B" [ref=e1401]
+              - cell [ref=e1406]:
+                - link "$28.18M" [ref=e1408]:
+                  - /url: /currencies/ethena-usde/#markets
+              - cell "4.61B USDe" [ref=e1412]
+              - cell "Neutral" [ref=e1416]
+              - cell [ref=e1427]:
+                - img "ethena-usde-7d-price-graph" [ref=e1428]
+            - row [ref=e1429] [cursor=pointer]:
+              - cell [ref=e1430]
+              - cell [ref=e1434]:
+                - paragraph [ref=e1435]: "17"
+              - cell [ref=e1436]:
+                - link [ref=e1439]:
+                  - /url: /currencies/stellar/
+                  - generic [ref=e1440]:
+                    - img "XLM logo" [ref=e1441]
+                    - generic [ref=e1443]:
+                      - paragraph [ref=e1444]: Stellar
+                      - paragraph [ref=e1446]: XLM
+              - cell "$0.1222" [ref=e1447]
+              - cell "H 0.72%" [ref=e1449]:
+                - generic [ref=e1450]:
+                  - generic [ref=e1451]: H
+                  - text: 0.72%
+              - cell "K 2.99%" [ref=e1452]:
+                - generic [ref=e1453]:
+                  - generic [ref=e1454]: K
+                  - text: 2.99%
+              - cell "H 0.28%" [ref=e1455]:
+                - generic [ref=e1456]:
+                  - generic [ref=e1457]: H
+                  - text: 0.28%
+              - cell "$4.34B" [ref=e1458]
+              - cell [ref=e1463]:
+                - link "$155.7M" [ref=e1465]:
+                  - /url: /currencies/stellar/#markets
+              - cell "35.53B XLM" [ref=e1469]
+              - cell "3.94" [ref=e1475]
+              - cell [ref=e1490]:
+                - img "stellar-7d-price-graph" [ref=e1491]
+            - row [ref=e1492] [cursor=pointer]:
+              - cell [ref=e1493]
+              - cell [ref=e1497]:
+                - paragraph [ref=e1498]: "18"
+              - cell [ref=e1499]:
+                - link [ref=e1502]:
+                  - /url: /currencies/multi-collateral-dai/
+                  - generic [ref=e1503]:
+                    - img "DAI logo" [ref=e1504]
+                    - generic [ref=e1506]:
+                      - paragraph [ref=e1507]: Dai
+                      - paragraph [ref=e1509]: DAI
+              - cell "$0.9998" [ref=e1510]
+              - cell "H 0.01%" [ref=e1512]:
+                - generic [ref=e1513]:
+                  - generic [ref=e1514]: H
+                  - text: 0.01%
+              - cell "K 0.04%" [ref=e1515]:
+                - generic [ref=e1516]:
+                  - generic [ref=e1517]: K
+                  - text: 0.04%
+              - cell "K 0.03%" [ref=e1518]:
+                - generic [ref=e1519]:
+                  - generic [ref=e1520]: K
+                  - text: 0.03%
+              - cell "$4.22B" [ref=e1521]
+              - cell [ref=e1526]:
+                - link "$19.58M" [ref=e1528]:
+                  - /url: /currencies/multi-collateral-dai/#markets
+              - cell "4.22B DAI" [ref=e1532]
+              - cell "Neutral" [ref=e1536]
+              - cell [ref=e1547]:
+                - img "multi-collateral-dai-7d-price-graph" [ref=e1548]
+            - row [ref=e1549] [cursor=pointer]:
+              - cell [ref=e1550]
+              - cell [ref=e1554]:
+                - paragraph [ref=e1555]: "19"
+              - cell [ref=e1556]:
+                - link [ref=e1559]:
+                  - /url: /currencies/bitcoin-cash/
+                  - generic [ref=e1560]:
+                    - img "BCH logo" [ref=e1561]
+                    - generic [ref=e1563]:
+                      - paragraph [ref=e1564]: Bitcoin Cash
+                      - paragraph [ref=e1566]: BCH
+              - cell "$185.63" [ref=e1567]
+              - cell "H 0.98%" [ref=e1569]:
+                - generic [ref=e1570]:
+                  - generic [ref=e1571]: H
+                  - text: 0.98%
+              - cell "K 6.04%" [ref=e1572]:
+                - generic [ref=e1573]:
+                  - generic [ref=e1574]: K
+                  - text: 6.04%
+              - cell "H 11.08%" [ref=e1575]:
+                - generic [ref=e1576]:
+                  - generic [ref=e1577]: H
+                  - text: 11.08%
+              - cell "$3.73B" [ref=e1578]
+              - cell [ref=e1583]:
+                - link "$169.49M" [ref=e1585]:
+                  - /url: /currencies/bitcoin-cash/#markets
+              - cell "20.12M BCH" [ref=e1589]
+              - cell "Neutral" [ref=e1595]
+              - cell [ref=e1608]:
+                - img "bitcoin-cash-7d-price-graph" [ref=e1609]
+            - row [ref=e1610] [cursor=pointer]:
+              - cell [ref=e1611]
+              - cell [ref=e1615]:
+                - paragraph [ref=e1616]: "20"
+              - cell [ref=e1617]:
+                - link [ref=e1620]:
+                  - /url: /currencies/near-protocol/
+                  - generic [ref=e1621]:
+                    - img "NEAR logo" [ref=e1622]
+                    - generic [ref=e1624]:
+                      - paragraph [ref=e1625]: NEAR Protocol
+                      - paragraph [ref=e1627]: NEAR
+              - cell "$2.80" [ref=e1628]
+              - cell "H 0.90%" [ref=e1630]:
+                - generic [ref=e1631]:
+                  - generic [ref=e1632]: H
+                  - text: 0.90%
+              - cell "H 5.95%" [ref=e1633]:
+                - generic [ref=e1634]:
+                  - generic [ref=e1635]: H
+                  - text: 5.95%
+              - cell "H 5.53%" [ref=e1636]:
+                - generic [ref=e1637]:
+                  - generic [ref=e1638]: H
+                  - text: 5.53%
+              - cell "$3.67B" [ref=e1639]
+              - cell [ref=e1644]:
+                - link "$673.39M" [ref=e1646]:
+                  - /url: /currencies/near-protocol/#markets
+              - cell "1.31B NEAR" [ref=e1650]
+              - cell "3.53" [ref=e1654]
+              - cell [ref=e1669]:
+                - img "near-protocol-7d-price-graph" [ref=e1670]
+            - row [ref=e1671] [cursor=pointer]:
+              - cell [ref=e1672]
+              - cell [ref=e1676]:
+                - paragraph [ref=e1677]: "21"
+              - cell [ref=e1678]:
+                - link [ref=e1681]:
+                  - /url: /currencies/canton-network/
+                  - generic [ref=e1682]:
+                    - img "CC logo" [ref=e1683]
+                    - generic [ref=e1685]:
+                      - paragraph [ref=e1686]: Canton
+                      - paragraph [ref=e1688]: CC
+              - cell "$0.07190" [ref=e1689]
+              - cell "H 0.69%" [ref=e1691]:
+                - generic [ref=e1692]:
+                  - generic [ref=e1693]: H
+                  - text: 0.69%
+              - cell "H 0.96%" [ref=e1694]:
+                - generic [ref=e1695]:
+                  - generic [ref=e1696]: H
+                  - text: 0.96%
+              - cell "H 3.72%" [ref=e1697]:
+                - generic [ref=e1698]:
+                  - generic [ref=e1699]: H
+                  - text: 3.72%
+              - cell "$2.88B" [ref=e1700]
+              - cell [ref=e1705]:
+                - link "$10.21M" [ref=e1707]:
+                  - /url: /currencies/canton-network/#markets
+              - cell "40.17B CC" [ref=e1711]
+              - cell "-6.00" [ref=e1715]
+              - cell [ref=e1730]:
+                - img "canton-network-7d-price-graph" [ref=e1731]
+            - row [ref=e1732] [cursor=pointer]:
+              - cell [ref=e1733]
+              - cell [ref=e1737]:
+                - paragraph [ref=e1738]: "22"
+              - cell [ref=e1739]:
+                - link [ref=e1742]:
+                  - /url: /currencies/tether-gold/
+                  - generic [ref=e1743]:
+                    - img "XAUt logo" [ref=e1744]
+                    - generic [ref=e1746]:
+                      - paragraph [ref=e1747]: Tether Gold
+                      - paragraph [ref=e1749]: XAUt
+              - cell "$3,732.08" [ref=e1750]
+              - cell "H 0.31%" [ref=e1752]:
+                - generic [ref=e1753]:
+                  - generic [ref=e1754]: H
+                  - text: 0.31%
+              - cell "H 0.56%" [ref=e1755]:
+                - generic [ref=e1756]:
+                  - generic [ref=e1757]: H
+                  - text: 0.56%
+              - cell "K 2.64%" [ref=e1758]:
+                - generic [ref=e1759]:
+                  - generic [ref=e1760]: K
+                  - text: 2.64%
+              - cell "$2.79B" [ref=e1761]
+              - cell [ref=e1766]:
+                - link "$209.6M" [ref=e1768]:
+                  - /url: /currencies/tether-gold/#markets
+              - cell "749.42K XAUt" [ref=e1772]
+              - cell "Neutral" [ref=e1776]
+              - cell [ref=e1789]:
+                - img "tether-gold-7d-price-graph" [ref=e1790]
+            - row [ref=e1791] [cursor=pointer]:
+              - cell [ref=e1792]
+              - cell [ref=e1796]:
+                - paragraph [ref=e1797]: "23"
+              - cell [ref=e1798]:
+                - link [ref=e1801]:
+                  - /url: /currencies/ripple-usd/
+                  - generic [ref=e1802]:
+                    - img "RLUSD logo" [ref=e1803]
+                    - generic [ref=e1805]:
+                      - paragraph [ref=e1806]: Ripple USD
+                      - paragraph [ref=e1808]: RLUSD
+              - cell "$0.9999" [ref=e1809]
+              - cell "H 0.01%" [ref=e1811]:
+                - generic [ref=e1812]:
+                  - generic [ref=e1813]: H
+                  - text: 0.01%
+              - cell "K 0.00%" [ref=e1814]:
+                - generic [ref=e1815]:
+                  - generic [ref=e1816]: K
+                  - text: 0.00%
+              - cell "K 0.00%" [ref=e1817]:
+                - generic [ref=e1818]:
+                  - generic [ref=e1819]: K
+                  - text: 0.00%
+              - cell "$2.75B" [ref=e1820]
+              - cell [ref=e1825]:
+                - link "$451.28M" [ref=e1827]:
+                  - /url: /currencies/ripple-usd/#markets
+              - cell "2.75B RLUSD" [ref=e1831]
+              - cell "4.93" [ref=e1835]
+              - cell [ref=e1850]:
+                - img "ripple-usd-7d-price-graph" [ref=e1851]
+            - row [ref=e1852] [cursor=pointer]:
+              - cell [ref=e1853]
+              - cell [ref=e1857]:
+                - paragraph [ref=e1858]: "24"
+              - cell [ref=e1859]:
+                - link [ref=e1862]:
+                  - /url: /currencies/litecoin/
+                  - generic [ref=e1863]:
+                    - img "LTC logo" [ref=e1864]
+                    - generic [ref=e1866]:
+                      - paragraph [ref=e1867]: Litecoin
+                      - paragraph [ref=e1869]: LTC
+              - cell "$34.96" [ref=e1870]
+              - cell "H 0.56%" [ref=e1872]:
+                - generic [ref=e1873]:
+                  - generic [ref=e1874]: H
+                  - text: 0.56%
+              - cell "K 3.34%" [ref=e1875]:
+                - generic [ref=e1876]:
+                  - generic [ref=e1877]: K
+                  - text: 3.34%
+              - cell "H 18.75%" [ref=e1878]:
+                - generic [ref=e1879]:
+                  - generic [ref=e1880]: H
+                  - text: 18.75%
+              - cell "$2.72B" [ref=e1881]
+              - cell [ref=e1886]:
+                - link "$330.53M" [ref=e1888]:
+                  - /url: /currencies/litecoin/#markets
+              - cell "77.9M LTC" [ref=e1892]
+              - cell "Neutral" [ref=e1898]
+              - cell [ref=e1911]:
+                - img "litecoin-7d-price-graph" [ref=e1912]
+            - row [ref=e1913] [cursor=pointer]:
+              - cell [ref=e1914]
+              - cell [ref=e1918]:
+                - paragraph [ref=e1919]: "25"
+              - cell [ref=e1920]:
+                - link [ref=e1923]:
+                  - /url: /currencies/avalanche/
+                  - generic [ref=e1924]:
+                    - img "AVAX logo" [ref=e1925]
+                    - generic [ref=e1927]:
+                      - paragraph [ref=e1928]: Avalanche
+                      - paragraph [ref=e1930]: AVAX
+              - cell "$5.67" [ref=e1931]
+              - cell "H 1.18%" [ref=e1933]:
+                - generic [ref=e1934]:
+                  - generic [ref=e1935]: H
+                  - text: 1.18%
+              - cell "K 0.41%" [ref=e1936]:
+                - generic [ref=e1937]:
+                  - generic [ref=e1938]: K
+                  - text: 0.41%
+              - cell "H 11.22%" [ref=e1939]:
+                - generic [ref=e1940]:
+                  - generic [ref=e1941]: H
+                  - text: 11.22%
+              - cell "$2.53B" [ref=e1942]
+              - cell [ref=e1947]:
+                - link "$196.4M" [ref=e1949]:
+                  - /url: /currencies/avalanche/#markets
+              - cell "446.88M AVAX" [ref=e1953]
+              - cell "3.14" [ref=e1959]
+              - cell [ref=e1974]:
+                - img "avalanche-7d-price-graph" [ref=e1975]
+            - row [ref=e1976]:
+              - cell [ref=e1977]
+              - cell [ref=e1978]
+              - cell [ref=e1979]:
+                - link "Global Dollar USDG" [ref=e1980] [cursor=pointer]:
+                  - /url: /currencies/global-dollar-usdg/
+                  - generic [ref=e1982]: Global Dollar
+                  - generic [ref=e1983]: USDG
+              - cell "$1.00" [ref=e1984]
+              - cell [ref=e1985]
+            - row [ref=e1986]:
+              - cell [ref=e1987]
+              - cell [ref=e1988]
+              - cell [ref=e1989]:
+                - link "Uniswap UNI" [ref=e1990] [cursor=pointer]:
+                  - /url: /currencies/uniswap/
+                  - generic [ref=e1992]: Uniswap
+                  - generic [ref=e1993]: UNI
+              - cell "$3.93" [ref=e1994]
+              - cell [ref=e1995]
+            - row [ref=e1996]:
+              - cell [ref=e1997]
+              - cell [ref=e1998]
+              - cell [ref=e1999]:
+                - link "Sui SUI" [ref=e2000] [cursor=pointer]:
+                  - /url: /currencies/sui/
+                  - generic [ref=e2002]: Sui
+                  - generic [ref=e2003]: SUI
+              - cell "$0.59" [ref=e2004]
+              - cell [ref=e2005]
+            - row [ref=e2006]:
+              - cell [ref=e2007]
+              - cell [ref=e2008]
+              - cell [ref=e2009]:
+                - link "PayPal USD PYUSD" [ref=e2010] [cursor=pointer]:
+                  - /url: /currencies/paypal-usd/
+                  - generic [ref=e2012]: PayPal USD
+                  - generic [ref=e2013]: PYUSD
+              - cell "$1.00" [ref=e2014]
+              - cell [ref=e2015]
+            - row [ref=e2016]:
+              - cell [ref=e2017]
+              - cell [ref=e2018]
+              - cell [ref=e2019]:
+                - link "Gram (prev. Toncoin) GRAM" [ref=e2020] [cursor=pointer]:
+                  - /url: /currencies/gram/
+                  - generic [ref=e2022]: Gram (prev. Toncoin)
+                  - generic [ref=e2023]: GRAM
+              - cell "$0.80" [ref=e2024]
+              - cell [ref=e2025]
+            - row [ref=e2026]:
+              - cell [ref=e2027]
+              - cell [ref=e2028]
+              - cell [ref=e2029]:
+                - link "Hedera HBAR" [ref=e2030] [cursor=pointer]:
+                  - /url: /currencies/hedera/
+                  - generic [ref=e2032]: Hedera
+                  - generic [ref=e2033]: HBAR
+              - cell "$0.05" [ref=e2034]
+              - cell [ref=e2035]
+            - row [ref=e2036]:
+              - cell [ref=e2037]
+              - cell [ref=e2038]
+              - cell [ref=e2039]:
+                - link "World Liberty Financial USD USD1" [ref=e2040] [cursor=pointer]:
+                  - /url: /currencies/usd1/
+                  - generic [ref=e2042]: World Liberty Financial USD
+                  - generic [ref=e2043]: USD1
+              - cell "$1.00" [ref=e2044]
+              - cell [ref=e2045]
+            - row [ref=e2046]:
+              - cell [ref=e2047]
+              - cell [ref=e2048]
+              - cell [ref=e2049]:
+                - link "Shiba Inu SHIB" [ref=e2050] [cursor=pointer]:
+                  - /url: /currencies/shiba-inu/
+                  - generic [ref=e2052]: Shiba Inu
+                  - generic [ref=e2053]: SHIB
+              - cell "$0.00" [ref=e2054]
+              - cell [ref=e2055]
+            - row [ref=e2056]:
+              - cell [ref=e2057]
+              - cell [ref=e2058]
+              - cell [ref=e2059]:
+                - link "Bittensor TAO" [ref=e2060] [cursor=pointer]:
+                  - /url: /currencies/bittensor/
+                  - generic [ref=e2062]: Bittensor
+                  - generic [ref=e2063]: TAO
+              - cell "$154.84" [ref=e2064]
+              - cell [ref=e2065]
+            - row [ref=e2066]:
+              - cell [ref=e2067]
+              - cell [ref=e2068]
+              - cell [ref=e2069]:
+                - link "Cronos CRO" [ref=e2070] [cursor=pointer]:
+                  - /url: /currencies/cronos/
+                  - generic [ref=e2072]: Cronos
+                  - generic [ref=e2073]: CRO
+              - cell "$0.03" [ref=e2074]
+              - cell [ref=e2075]
+            - row [ref=e2076]:
+              - cell [ref=e2077]
+              - cell [ref=e2078]
+              - cell [ref=e2079]:
+                - link "PAX Gold PAXG" [ref=e2080] [cursor=pointer]:
+                  - /url: /currencies/pax-gold/
+                  - generic [ref=e2082]: PAX Gold
+                  - generic [ref=e2083]: PAXG
+              - cell "$3729.00" [ref=e2084]
+              - cell [ref=e2085]
+            - row [ref=e2086]:
+              - cell [ref=e2087]
+              - cell [ref=e2088]
+              - cell [ref=e2089]:
+                - link "United Stables U" [ref=e2090] [cursor=pointer]:
+                  - /url: /currencies/united-stables/
+                  - generic [ref=e2092]: United Stables
+                  - generic [ref=e2093]: U
+              - cell "$1.00" [ref=e2094]
+              - cell [ref=e2095]
+            - row [ref=e2096]:
+              - cell [ref=e2097]
+              - cell [ref=e2098]
+              - cell [ref=e2099]:
+                - link "OKB OKB" [ref=e2100] [cursor=pointer]:
+                  - /url: /currencies/okb/
+                  - generic [ref=e2102]: OKB
+                  - generic [ref=e2103]: OKB
+              - cell "$75.62" [ref=e2104]
+              - cell [ref=e2105]
+            - row [ref=e2106]:
+              - cell [ref=e2107]
+              - cell [ref=e2108]
+              - cell [ref=e2109]:
+                - link "Pepe PEPE" [ref=e2110] [cursor=pointer]:
+                  - /url: /currencies/pepe/
+                  - generic [ref=e2112]: Pepe
+                  - generic [ref=e2113]: PEPE
+              - cell "$0.00" [ref=e2114]
+              - cell [ref=e2115]
+            - row [ref=e2116]:
+              - cell [ref=e2117]
+              - cell [ref=e2118]
+              - cell [ref=e2119]:
+                - link "Quant QNT" [ref=e2120] [cursor=pointer]:
+                  - /url: /currencies/quant/
+                  - generic [ref=e2122]: Quant
+                  - generic [ref=e2123]: QNT
+              - cell "$117.81" [ref=e2124]
+              - cell [ref=e2125]
+            - row [ref=e2126]:
+              - cell [ref=e2127]
+              - cell [ref=e2128]
+              - cell [ref=e2129]:
+                - link "MemeCore M" [ref=e2130] [cursor=pointer]:
+                  - /url: /currencies/memecore/
+                  - generic [ref=e2132]: MemeCore
+                  - generic [ref=e2133]: M
+              - cell "$0.60" [ref=e2134]
+              - cell [ref=e2135]
+            - row [ref=e2136]:
+              - cell [ref=e2137]
+              - cell [ref=e2138]
+              - cell [ref=e2139]:
+                - link "Pieverse PIEVERSE" [ref=e2140] [cursor=pointer]:
+                  - /url: /currencies/pieverse/
+                  - generic [ref=e2142]: Pieverse
+                  - generic [ref=e2143]: PIEVERSE
+              - cell "$4.60" [ref=e2144]
+              - cell [ref=e2145]
+            - row [ref=e2146]:
+              - cell [ref=e2147]
+              - cell [ref=e2148]
+              - cell [ref=e2149]:
+                - link "USDD USDD" [ref=e2150] [cursor=pointer]:
+                  - /url: /currencies/usdd/
+                  - generic [ref=e2152]: USDD
+                  - generic [ref=e2153]: USDD
+              - cell "$1.00" [ref=e2154]
+              - cell [ref=e2155]
+            - row [ref=e2156]:
+              - cell [ref=e2157]
+              - cell [ref=e2158]
+              - cell [ref=e2159]:
+                - link "Aave AAVE" [ref=e2160] [cursor=pointer]:
+                  - /url: /currencies/aave/
+                  - generic [ref=e2162]: Aave
+                  - generic [ref=e2163]: AAVE
+              - cell "$84.14" [ref=e2164]
+              - cell [ref=e2165]
+            - row [ref=e2166]:
+              - cell [ref=e2167]
+              - cell [ref=e2168]
+              - cell [ref=e2169]:
+                - link "Ethena ENA" [ref=e2170] [cursor=pointer]:
+                  - /url: /currencies/ethena/
+                  - generic [ref=e2172]: Ethena
+                  - generic [ref=e2173]: ENA
+              - cell "$0.09" [ref=e2174]
+              - cell [ref=e2175]
+            - row [ref=e2176]:
+              - cell [ref=e2177]
+              - cell [ref=e2178]
+              - cell [ref=e2179]:
+                - link "Venice Token VVV" [ref=e2180] [cursor=pointer]:
+                  - /url: /currencies/venice-token/
+                  - generic [ref=e2182]: Venice Token
+                  - generic [ref=e2183]: VVV
+              - cell "$23.84" [ref=e2184]
+              - cell [ref=e2185]
+            - row [ref=e2186]:
+              - cell [ref=e2187]
+              - cell [ref=e2188]
+              - cell [ref=e2189]:
+                - link "JUST JST" [ref=e2190] [cursor=pointer]:
+                  - /url: /currencies/just/
+                  - generic [ref=e2192]: JUST
+                  - generic [ref=e2193]: JST
+              - cell "$0.14" [ref=e2194]
+              - cell [ref=e2195]
+            - row [ref=e2196]:
+              - cell [ref=e2197]
+              - cell [ref=e2198]
+              - cell [ref=e2199]:
+                - link "Ondo ONDO" [ref=e2200] [cursor=pointer]:
+                  - /url: /currencies/ondo-finance/
+                  - generic [ref=e2202]: Ondo
+                  - generic [ref=e2203]: ONDO
+              - cell "$0.23" [ref=e2204]
+              - cell [ref=e2205]
+            - row [ref=e2206]:
+              - cell [ref=e2207]
+              - cell [ref=e2208]
+              - cell [ref=e2209]:
+                - link "Sky SKY" [ref=e2210] [cursor=pointer]:
+                  - /url: /currencies/sky/
+                  - generic [ref=e2212]: Sky
+                  - generic [ref=e2213]: SKY
+              - cell "$0.05" [ref=e2214]
+              - cell [ref=e2215]
+            - row [ref=e2216]:
+              - cell [ref=e2217]
+              - cell [ref=e2218]
+              - cell [ref=e2219]:
+                - link "Pump.fun PUMP" [ref=e2220] [cursor=pointer]:
+                  - /url: /currencies/pump-fun/
+                  - generic [ref=e2222]: Pump.fun
+                  - generic [ref=e2223]: PUMP
+              - cell "$0.00" [ref=e2224]
+              - cell [ref=e2225]
+            - row [ref=e2226]:
+              - cell [ref=e2227]
+              - cell [ref=e2228]
+              - cell [ref=e2229]:
+                - link "Aster ASTER" [ref=e2230] [cursor=pointer]:
+                  - /url: /currencies/aster/
+                  - generic [ref=e2232]: Aster
+                  - generic [ref=e2233]: ASTER
+              - cell "$0.38" [ref=e2234]
+              - cell [ref=e2235]
+            - row [ref=e2236]:
+              - cell [ref=e2237]
+              - cell [ref=e2238]
+              - cell [ref=e2239]:
+                - link "Algorand ALGO" [ref=e2240] [cursor=pointer]:
+                  - /url: /currencies/algorand/
+                  - generic [ref=e2242]: Algorand
+                  - generic [ref=e2243]: ALGO
+              - cell "$0.11" [ref=e2244]
+              - cell [ref=e2245]
+            - row [ref=e2246]:
+              - cell [ref=e2247]
+              - cell [ref=e2248]
+              - cell [ref=e2249]:
+                - link "Mantle MNT" [ref=e2250] [cursor=pointer]:
+                  - /url: /currencies/mantle/
+                  - generic [ref=e2252]: Mantle
+                  - generic [ref=e2253]: MNT
+              - cell "$0.28" [ref=e2254]
+              - cell [ref=e2255]
+            - row [ref=e2256]:
+              - cell [ref=e2257]
+              - cell [ref=e2258]
+              - cell [ref=e2259]:
+                - link "Bitget Token BGB" [ref=e2260] [cursor=pointer]:
+                  - /url: /currencies/bitget-token-new/
+                  - generic [ref=e2262]: Bitget Token
+                  - generic [ref=e2263]: BGB
+              - cell "$1.30" [ref=e2264]
+              - cell [ref=e2265]
+            - row [ref=e2266]:
+              - cell [ref=e2267]
+              - cell [ref=e2268]
+              - cell [ref=e2269]:
+                - link "Internet Computer ICP" [ref=e2270] [cursor=pointer]:
+                  - /url: /currencies/internet-computer/
+                  - generic [ref=e2272]: Internet Computer
+                  - generic [ref=e2273]: ICP
+              - cell "$1.61" [ref=e2274]
+              - cell [ref=e2275]
+            - row [ref=e2276]:
+              - cell [ref=e2277]
+              - cell [ref=e2278]
+              - cell [ref=e2279]:
+                - link "Polkadot DOT" [ref=e2280] [cursor=pointer]:
+                  - /url: /currencies/polkadot-new/
+                  - generic [ref=e2282]: Polkadot
+                  - generic [ref=e2283]: DOT
+              - cell "$0.52" [ref=e2284]
+              - cell [ref=e2285]
+            - row [ref=e2286]:
+              - cell [ref=e2287]
+              - cell [ref=e2288]
+              - cell [ref=e2289]:
+                - link "Worldcoin WLD" [ref=e2290] [cursor=pointer]:
+                  - /url: /currencies/worldcoin-org/
+                  - generic [ref=e2292]: Worldcoin
+                  - generic [ref=e2293]: WLD
+              - cell "$0.21" [ref=e2294]
+              - cell [ref=e2295]
+            - row [ref=e2296]:
+              - cell [ref=e2297]
+              - cell [ref=e2298]
+              - cell [ref=e2299]:
+                - link "Midnight NIGHT" [ref=e2300] [cursor=pointer]:
+                  - /url: /currencies/midnight-network/
+                  - generic [ref=e2302]: Midnight
+                  - generic [ref=e2303]: NIGHT
+              - cell "$0.05" [ref=e2304]
+              - cell [ref=e2305]
+            - row [ref=e2306]:
+              - cell [ref=e2307]
+              - cell [ref=e2308]
+              - cell [ref=e2309]:
+                - link "Kaspa KAS" [ref=e2310] [cursor=pointer]:
+                  - /url: /currencies/kaspa/
+                  - generic [ref=e2312]: Kaspa
+                  - generic [ref=e2313]: KAS
+              - cell "$0.03" [ref=e2314]
+              - cell [ref=e2315]
+            - row [ref=e2316]:
+              - cell [ref=e2317]
+              - cell [ref=e2318]
+              - cell [ref=e2319]:
+                - link "Morpho MORPHO" [ref=e2320] [cursor=pointer]:
+                  - /url: /currencies/morpho/
+                  - generic [ref=e2322]: Morpho
+                  - generic [ref=e2323]: MORPHO
+              - cell "$1.20" [ref=e2324]
+              - cell [ref=e2325]
+            - row [ref=e2326]:
+              - cell [ref=e2327]
+              - cell [ref=e2328]
+              - cell [ref=e2329]:
+                - link "Ethereum Classic ETC" [ref=e2330] [cursor=pointer]:
+                  - /url: /currencies/ethereum-classic/
+                  - generic [ref=e2332]: Ethereum Classic
+                  - generic [ref=e2333]: ETC
+              - cell "$4.73" [ref=e2334]
+              - cell [ref=e2335]
+            - row [ref=e2336]:
+              - cell [ref=e2337]
+              - cell [ref=e2338]
+              - cell [ref=e2339]:
+                - link "Arbitrum ARB" [ref=e2340] [cursor=pointer]:
+                  - /url: /currencies/arbitrum/
+                  - generic [ref=e2342]: Arbitrum
+                  - generic [ref=e2343]: ARB
+              - cell "$0.10" [ref=e2344]
+              - cell [ref=e2345]
+            - row [ref=e2346]:
+              - cell [ref=e2347]
+              - cell [ref=e2348]
+              - cell [ref=e2349]:
+                - link "Jupiter JUP" [ref=e2350] [cursor=pointer]:
+                  - /url: /currencies/jupiter-ag/
+                  - generic [ref=e2352]: Jupiter
+                  - generic [ref=e2353]: JUP
+              - cell "$0.21" [ref=e2354]
+              - cell [ref=e2355]
+            - row [ref=e2356]:
+              - cell [ref=e2357]
+              - cell [ref=e2358]
+              - cell [ref=e2359]:
+                - link "GateToken GT" [ref=e2360] [cursor=pointer]:
+                  - /url: /currencies/gatetoken/
+                  - generic [ref=e2362]: GateToken
+                  - generic [ref=e2363]: GT
+              - cell "$6.33" [ref=e2364]
+              - cell [ref=e2365]
+            - row [ref=e2366]:
+              - cell [ref=e2367]
+              - cell [ref=e2368]
+              - cell [ref=e2369]:
+                - link "KuCoin Token KCS" [ref=e2370] [cursor=pointer]:
+                  - /url: /currencies/kucoin-token/
+                  - generic [ref=e2372]: KuCoin Token
+                  - generic [ref=e2373]: KCS
+              - cell "$4.71" [ref=e2374]
+              - cell [ref=e2375]
+            - row [ref=e2376]:
+              - cell [ref=e2377]
+              - cell [ref=e2378]
+              - cell [ref=e2379]:
+                - link "Polygon (prev. MATIC) POL" [ref=e2380] [cursor=pointer]:
+                  - /url: /currencies/polygon-ecosystem-token/
+                  - generic [ref=e2382]: Polygon (prev. MATIC)
+                  - generic [ref=e2383]: POL
+              - cell "$0.06" [ref=e2384]
+              - cell [ref=e2385]
+            - row [ref=e2386]:
+              - cell [ref=e2387]
+              - cell [ref=e2388]
+              - cell [ref=e2389]:
+                - link "Render RENDER" [ref=e2390] [cursor=pointer]:
+                  - /url: /currencies/render/
+                  - generic [ref=e2392]: Render
+                  - generic [ref=e2393]: RENDER
+              - cell "$1.08" [ref=e2394]
+              - cell [ref=e2395]
+            - row [ref=e2396]:
+              - cell [ref=e2397]
+              - cell [ref=e2398]
+              - cell [ref=e2399]:
+                - link "Cosmos ATOM" [ref=e2400] [cursor=pointer]:
+                  - /url: /currencies/cosmos/
+                  - generic [ref=e2402]: Cosmos
+                  - generic [ref=e2403]: ATOM
+              - cell "$1.06" [ref=e2404]
+              - cell [ref=e2405]
+            - row [ref=e2406]:
+              - cell [ref=e2407]
+              - cell [ref=e2408]
+              - cell [ref=e2409]:
+                - link "XDC Network XDC" [ref=e2410] [cursor=pointer]:
+                  - /url: /currencies/xdc-network/
+                  - generic [ref=e2412]: XDC Network
+                  - generic [ref=e2413]: XDC
+              - cell "$0.03" [ref=e2414]
+              - cell [ref=e2415]
+            - row [ref=e2416]:
+              - cell [ref=e2417]
+              - cell [ref=e2418]
+              - cell [ref=e2419]:
+                - link "Pi PI" [ref=e2420] [cursor=pointer]:
+                  - /url: /currencies/pi/
+                  - generic [ref=e2422]: Pi
+                  - generic [ref=e2423]: PI
+              - cell "$0.05" [ref=e2424]
+              - cell [ref=e2425]
+            - row [ref=e2426]:
+              - cell [ref=e2427]
+              - cell [ref=e2428]
+              - cell [ref=e2429]:
+                - link "LayerZero ZRO" [ref=e2430] [cursor=pointer]:
+                  - /url: /currencies/layerzero/
+                  - generic [ref=e2432]: LayerZero
+                  - generic [ref=e2433]: ZRO
+              - cell "$0.69" [ref=e2434]
+              - cell [ref=e2435]
+            - row [ref=e2436]:
+              - cell [ref=e2437]
+              - cell [ref=e2438]
+              - cell [ref=e2439]:
+                - link "Injective INJ" [ref=e2440] [cursor=pointer]:
+                  - /url: /currencies/injective/
+                  - generic [ref=e2442]: Injective
+                  - generic [ref=e2443]: INJ
+              - cell "$5.18" [ref=e2444]
+              - cell [ref=e2445]
+            - row [ref=e2446]:
+              - cell [ref=e2447]
+              - cell [ref=e2448]
+              - cell [ref=e2449]:
+                - link "TrueUSD TUSD" [ref=e2450] [cursor=pointer]:
+                  - /url: /currencies/trueusd/
+                  - generic [ref=e2452]: TrueUSD
+                  - generic [ref=e2453]: TUSD
+              - cell "$1.00" [ref=e2454]
+              - cell [ref=e2455]
+            - row [ref=e2456]:
+              - cell [ref=e2457]
+              - cell [ref=e2458]
+              - cell [ref=e2459]:
+                - link "Lighter LIT" [ref=e2460] [cursor=pointer]:
+                  - /url: /currencies/lighter/
+                  - generic [ref=e2462]: Lighter
+                  - generic [ref=e2463]: LIT
+              - cell "$1.96" [ref=e2464]
+              - cell [ref=e2465]
+            - row [ref=e2466]:
+              - cell [ref=e2467]
+              - cell [ref=e2468]
+              - cell [ref=e2469]:
+                - link "币安人生 币安人生" [ref=e2470] [cursor=pointer]:
+                  - /url: /currencies/bianrensheng/
+                  - generic [ref=e2472]: 币安人生
+                  - generic [ref=e2473]: 币安人生
+              - cell "$0.48" [ref=e2474]
+              - cell [ref=e2475]
+            - row [ref=e2476]:
+              - cell [ref=e2477]
+              - cell [ref=e2478]
+              - cell [ref=e2479]:
+                - link "EURC EURC" [ref=e2480] [cursor=pointer]:
+                  - /url: /currencies/euro-coin/
+                  - generic [ref=e2482]: EURC
+                  - generic [ref=e2483]: EURC
+              - cell "$1.09" [ref=e2484]
+              - cell [ref=e2485]
+            - row [ref=e2486]:
+              - cell [ref=e2487]
+              - cell [ref=e2488]
+              - cell [ref=e2489]:
+                - link "Starknet STRK" [ref=e2490] [cursor=pointer]:
+                  - /url: /currencies/starknet-token/
+                  - generic [ref=e2492]: Starknet
+                  - generic [ref=e2493]: STRK
+              - cell "$0.05" [ref=e2494]
+              - cell [ref=e2495]
+            - row [ref=e2496]:
+              - cell [ref=e2497]
+              - cell [ref=e2498]
+              - cell [ref=e2499]:
+                - link "Pancake CAKE" [ref=e2500] [cursor=pointer]:
+                  - /url: /currencies/pancakeswap/
+                  - generic [ref=e2502]: Pancake
+                  - generic [ref=e2503]: CAKE
+              - cell "$1.32" [ref=e2504]
+              - cell [ref=e2505]
+            - row [ref=e2506]:
+              - cell [ref=e2507]
+              - cell [ref=e2508]
+              - cell [ref=e2509]:
+                - link "Stacks STX" [ref=e2510] [cursor=pointer]:
+                  - /url: /currencies/stacks/
+                  - generic [ref=e2512]: Stacks
+                  - generic [ref=e2513]: STX
+              - cell "$0.21" [ref=e2514]
+              - cell [ref=e2515]
+            - row [ref=e2516]:
+              - cell [ref=e2517]
+              - cell [ref=e2518]
+              - cell [ref=e2519]:
+                - link "Dash DASH" [ref=e2520] [cursor=pointer]:
+                  - /url: /currencies/dash/
+                  - generic [ref=e2522]: Dash
+                  - generic [ref=e2523]: DASH
+              - cell "$29.83" [ref=e2524]
+              - cell [ref=e2525]
+            - row [ref=e2526]:
+              - cell [ref=e2527]
+              - cell [ref=e2528]
+              - cell [ref=e2529]:
+                - link "ether.fi ETHFI" [ref=e2530] [cursor=pointer]:
+                  - /url: /currencies/ether-fi-ethfi/
+                  - generic [ref=e2532]: ether.fi
+                  - generic [ref=e2533]: ETHFI
+              - cell "$0.37" [ref=e2534]
+              - cell [ref=e2535]
+            - row [ref=e2536]:
+              - cell [ref=e2537]
+              - cell [ref=e2538]
+              - cell [ref=e2539]:
+                - link "Flare FLR" [ref=e2540] [cursor=pointer]:
+                  - /url: /currencies/flare/
+                  - generic [ref=e2542]: Flare
+                  - generic [ref=e2543]: FLR
+              - cell "$0.00" [ref=e2544]
+              - cell [ref=e2545]
+            - row [ref=e2546]:
+              - cell [ref=e2547]
+              - cell [ref=e2548]
+              - cell [ref=e2549]:
+                - link "Filecoin FIL" [ref=e2550] [cursor=pointer]:
+                  - /url: /currencies/filecoin/
+                  - generic [ref=e2552]: Filecoin
+                  - generic [ref=e2553]: FIL
+              - cell "$0.41" [ref=e2554]
+              - cell [ref=e2555]
+            - row [ref=e2556]:
+              - cell [ref=e2557]
+              - cell [ref=e2558]
+              - cell [ref=e2559]:
+                - link "VeChain VET" [ref=e2560] [cursor=pointer]:
+                  - /url: /currencies/vechain/
+                  - generic [ref=e2562]: VeChain
+                  - generic [ref=e2563]: VET
+              - cell "$0.00" [ref=e2564]
+              - cell [ref=e2565]
+            - row [ref=e2566]:
+              - cell [ref=e2567]
+              - cell [ref=e2568]
+              - cell [ref=e2569]:
+                - link "Nexo NEXO" [ref=e2570] [cursor=pointer]:
+                  - /url: /currencies/nexo/
+                  - generic [ref=e2572]: Nexo
+                  - generic [ref=e2573]: NEXO
+              - cell "$0.53" [ref=e2574]
+              - cell [ref=e2575]
+            - row [ref=e2576]:
+              - cell [ref=e2577]
+              - cell [ref=e2578]
+              - cell [ref=e2579]:
+                - link "Pyth Network PYTH" [ref=e2580] [cursor=pointer]:
+                  - /url: /currencies/pyth-network/
+                  - generic [ref=e2582]: Pyth Network
+                  - generic [ref=e2583]: PYTH
+              - cell "$0.04" [ref=e2584]
+              - cell [ref=e2585]
+            - row [ref=e2586]:
+              - cell [ref=e2587]
+              - cell [ref=e2588]
+              - cell [ref=e2589]:
+                - link "Raydium RAY" [ref=e2590] [cursor=pointer]:
+                  - /url: /currencies/raydium/
+                  - generic [ref=e2592]: Raydium
+                  - generic [ref=e2593]: RAY
+              - cell "$1.20" [ref=e2594]
+              - cell [ref=e2595]
+            - row [ref=e2596]:
+              - cell [ref=e2597]
+              - cell [ref=e2598]
+              - cell [ref=e2599]:
+                - link "Aptos APT" [ref=e2600] [cursor=pointer]:
+                  - /url: /currencies/aptos/
+                  - generic [ref=e2602]: Aptos
+                  - generic [ref=e2603]: APT
+              - cell "$0.35" [ref=e2604]
+              - cell [ref=e2605]
+            - row [ref=e2606]:
+              - cell [ref=e2607]
+              - cell [ref=e2608]
+              - cell [ref=e2609]:
+                - link "Stable STABLE" [ref=e2610] [cursor=pointer]:
+                  - /url: /currencies/stable/
+                  - generic [ref=e2612]: Stable
+                  - generic [ref=e2613]: STABLE
+              - cell "$0.02" [ref=e2614]
+              - cell [ref=e2615]
+            - row [ref=e2616]:
+              - cell [ref=e2617]
+              - cell [ref=e2618]
+              - cell [ref=e2619]:
+                - link "Bitcoin SV BSV" [ref=e2620] [cursor=pointer]:
+                  - /url: /currencies/bitcoin-sv/
+                  - generic [ref=e2622]: Bitcoin SV
+                  - generic [ref=e2623]: BSV
+              - cell "$13.63" [ref=e2624]
+              - cell [ref=e2625]
+            - row [ref=e2626]:
+              - cell [ref=e2627]
+              - cell [ref=e2628]
+              - cell [ref=e2629]:
+                - link "BitTorrent [New] BTT" [ref=e2630] [cursor=pointer]:
+                  - /url: /currencies/bittorrent-new/
+                  - generic [ref=e2632]: BitTorrent [New]
+                  - generic [ref=e2633]: BTT
+              - cell "$0.00" [ref=e2634]
+              - cell [ref=e2635]
+            - row [ref=e2636]:
+              - cell [ref=e2637]
+              - cell [ref=e2638]
+              - cell [ref=e2639]:
+                - link "Kite KITE" [ref=e2640] [cursor=pointer]:
+                  - /url: /currencies/kite/
+                  - generic [ref=e2642]: Kite
+                  - generic [ref=e2643]: KITE
+              - cell "$0.09" [ref=e2644]
+              - cell [ref=e2645]
+            - row [ref=e2646]:
+              - cell [ref=e2647]
+              - cell [ref=e2648]
+              - cell [ref=e2649]:
+                - link "Aero AERO" [ref=e2650] [cursor=pointer]:
+                  - /url: /currencies/aerodrome-finance/
+                  - generic [ref=e2652]: Aero
+                  - generic [ref=e2653]: AERO
+              - cell "$0.32" [ref=e2654]
+              - cell [ref=e2655]
+            - row [ref=e2656]:
+              - cell [ref=e2657]
+              - cell [ref=e2658]
+              - cell [ref=e2659]:
+                - link "First Digital USD FDUSD" [ref=e2660] [cursor=pointer]:
+                  - /url: /currencies/first-digital-usd/
+                  - generic [ref=e2662]: First Digital USD
+                  - generic [ref=e2663]: FDUSD
+              - cell "$1.00" [ref=e2664]
+              - cell [ref=e2665]
+            - row [ref=e2666]:
+              - cell [ref=e2667]
+              - cell [ref=e2668]
+              - cell [ref=e2669]:
+                - link "Celestia TIA" [ref=e2670] [cursor=pointer]:
+                  - /url: /currencies/celestia/
+                  - generic [ref=e2672]: Celestia
+                  - generic [ref=e2673]: TIA
+              - cell "$0.25" [ref=e2674]
+              - cell [ref=e2675]
+            - row [ref=e2676]:
+              - cell [ref=e2677]
+              - cell [ref=e2678]
+              - cell [ref=e2679]:
+                - link "Sun [New] SUN" [ref=e2680] [cursor=pointer]:
+                  - /url: /currencies/sun-token/
+                  - generic [ref=e2682]: Sun [New]
+                  - generic [ref=e2683]: SUN
+              - cell "$0.01" [ref=e2684]
+              - cell [ref=e2685]
+            - row [ref=e2686]:
+              - cell [ref=e2687]
+              - cell [ref=e2688]
+              - cell [ref=e2689]:
+                - link "SPX6900 SPX" [ref=e2690] [cursor=pointer]:
+                  - /url: /currencies/spx6900/
+                  - generic [ref=e2692]: SPX6900
+                  - generic [ref=e2693]: SPX
+              - cell "$0.26" [ref=e2694]
+              - cell [ref=e2695]
+            - row [ref=e2696]:
+              - cell [ref=e2697]
+              - cell [ref=e2698]
+              - cell [ref=e2699]:
+                - link "Sei SEI" [ref=e2700] [cursor=pointer]:
+                  - /url: /currencies/sei/
+                  - generic [ref=e2702]: Sei
+                  - generic [ref=e2703]: SEI
+              - cell "$0.03" [ref=e2704]
+              - cell [ref=e2705]
+            - row [ref=e2706]:
+              - cell [ref=e2707]
+              - cell [ref=e2708]
+              - cell [ref=e2709]:
+                - link "Artificial Superintelligence Alliance FET" [ref=e2710] [cursor=pointer]:
+                  - /url: /currencies/artificial-superintelligence-alliance/
+                  - generic [ref=e2712]: Artificial Superintelligence Alliance
+                  - generic [ref=e2713]: FET
+              - cell "$0.09" [ref=e2714]
+              - cell [ref=e2715]
+            - row [ref=e2716]:
+              - cell [ref=e2717]
+              - cell [ref=e2718]
+              - cell [ref=e2719]:
+                - link "OFFICIAL TRUMP TRUMP" [ref=e2720] [cursor=pointer]:
+                  - /url: /currencies/official-trump/
+                  - generic [ref=e2722]: OFFICIAL TRUMP
+                  - generic [ref=e2723]: TRUMP
+              - cell "$0.74" [ref=e2724]
+              - cell [ref=e2725]
+        - text: •••
+        - generic [ref=e2726]:
+          - generic [ref=e2727]: Showing 1 - 100 out of 7754
+          - list [ref=e2730]:
+            - listitem [ref=e2731]:
+              - button "Previous page" [disabled] [ref=e2732] [cursor=pointer]
+            - listitem [ref=e2735] [cursor=pointer]:
+              - button "Page 1 is your current page" [ref=e2736]: "1"
+            - listitem [ref=e2737] [cursor=pointer]:
+              - button "Page 2" [ref=e2738]: "2"
+            - listitem [ref=e2739] [cursor=pointer]:
+              - button "Page 3" [ref=e2740]: "3"
+            - listitem [ref=e2741] [cursor=pointer]:
+              - button "Page 4" [ref=e2742]: "4"
+            - listitem [ref=e2743] [cursor=pointer]:
+              - button "Page 5" [ref=e2744]: "5"
+            - listitem [ref=e2745] [cursor=pointer]:
+              - button "Page 6" [ref=e2746]: "6"
+            - listitem [ref=e2747] [cursor=pointer]: •••
+            - listitem [ref=e2748] [cursor=pointer]:
+              - button "Page 78" [ref=e2749]: "78"
+            - listitem [ref=e2750] [cursor=pointer]:
+              - button "Next page" [ref=e2751]
+          - generic [ref=e2754]: Show 100
+        - generic [ref=e2771]:
+          - heading "Today's Cryptocurrency Prices by Market Cap" [level=1] [ref=e2772]
+          - generic [ref=e2773]:
+            - paragraph [ref=e2775]:
+              - text: The global crypto market cap is $1.72T, a
+              - generic [ref=e2776]:
+                - generic [ref=e2777]: K
+                - text: 0.86%
+              - text: increase over the last day.
+            - text: H K
+            - generic [ref=e2778] [cursor=pointer]: Read More
+        - generic [ref=e2780]:
+          - generic [ref=e2781]: Find out how we work by clicking here.
+          - text: Read More
+    - generic [ref=e2788]:
+      - generic [ref=e2789]:
+        - generic [ref=e2790]: Stay on top of crypto. All the time, any time.
+        - generic [ref=e2791]: Please keep me updated by email with the latest crypto news, research findings, reward programs, event updates, coin listings and more information from CoinMarketCap.
+      - generic [ref=e2793]:
+        - textbox "Enter your e-mail address" [ref=e2798]
+        - button "Submit" [ref=e2800]
+    - generic [ref=e2805]:
+      - generic [ref=e2809]:
+        - link "ISO 27001 and ISO 27701 certified":
+          - /url: https://pages.coinmarketcap.com/security-compliance-certifications/
+          - img "ISO 27001 and ISO 27701 certified"
+        - generic [ref=e2810]:
+          - link "SOC 1 attested":
+            - /url: https://pages.coinmarketcap.com/security-compliance-certifications/
+            - img "SOC 1 attested"
+          - link "SOC 2 attested":
+            - /url: https://pages.coinmarketcap.com/security-compliance-certifications/
+            - img "SOC 2 attested"
+      - generic [ref=e2811]:
+        - generic [ref=e2812]:
+          - generic [ref=e2813]: Business
+          - list [ref=e2814]:
+            - listitem [ref=e2815]:
+              - link "Advertise" [ref=e2816] [cursor=pointer]:
+                - /url: /ads/
+            - listitem [ref=e2817]:
+              - link "Get Listed" [ref=e2818] [cursor=pointer]:
+                - /url: https://support.coinmarketcap.com/hc/en-us/requests/new?ticket_form_id=360000493112
+            - listitem [ref=e2819]:
+              - link "CMC Labs" [ref=e2820] [cursor=pointer]:
+                - /url: https://coinmarketcap.com/events/cmc-labs/
+            - listitem [ref=e2821]:
+              - link "CMC Launch" [ref=e2822] [cursor=pointer]:
+                - /url: /cmclaunch/
+            - listitem [ref=e2823]:
+              - link "CMC Max" [ref=e2824] [cursor=pointer]:
+                - /url: https://coinmarketcap.com/products/cmc-max/
+            - listitem [ref=e2825]:
+              - link "CMC Diamonds" [ref=e2826] [cursor=pointer]:
+                - /url: /account/rewards/
+            - listitem [ref=e2827]:
+              - link "Enterprise API" [ref=e2828] [cursor=pointer]:
+                - /url: /api/enterprise/
+        - generic [ref=e2829]:
+          - generic [ref=e2830]: Developers
+          - list [ref=e2831]:
+            - listitem [ref=e2832]:
+              - link "CMC API" [ref=e2833] [cursor=pointer]:
+                - /url: /api/
+            - listitem [ref=e2834]:
+              - link "CMC Agent Hub" [ref=e2835] [cursor=pointer]:
+                - /url: /api/agent/
+            - listitem [ref=e2836]:
+              - link "Skills Marketplace" [ref=e2837] [cursor=pointer]:
+                - /url: /api/skills-marketplace/
+            - listitem [ref=e2838]:
+              - link "CMC MCP" [ref=e2839] [cursor=pointer]:
+                - /url: /api/mcp/
+            - listitem [ref=e2840]:
+              - link "Site Widgets" [ref=e2841] [cursor=pointer]:
+                - /url: /widget/ticker/
+        - generic [ref=e2842]:
+          - generic [ref=e2843]: Company
+          - list [ref=e2844]:
+            - listitem [ref=e2845]:
+              - link "About Us" [ref=e2846] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e2847]:
+              - link "Methodology" [ref=e2848] [cursor=pointer]:
+                - /url: /methodology/
+            - listitem [ref=e2849]:
+              - link "Security" [ref=e2850] [cursor=pointer]:
+                - /url: https://pages.coinmarketcap.com/security-compliance-certifications/
+            - listitem [ref=e2851]:
+              - link "Community Rules" [ref=e2852] [cursor=pointer]:
+                - /url: https://support.coinmarketcap.com/hc/en-us/articles/4412939497755-Community-Rules
+            - listitem [ref=e2853]:
+              - link "Terms of Use" [ref=e2854] [cursor=pointer]:
+                - /url: /legal/terms/
+            - listitem [ref=e2855]:
+              - link "Privacy Policy" [ref=e2856] [cursor=pointer]:
+                - /url: /legal/privacy/
+            - listitem [ref=e2857]: Cookie Preferences
+            - listitem [ref=e2858]:
+              - link "Cookie Policy" [ref=e2859] [cursor=pointer]:
+                - /url: /legal/cookie-policy/
+            - listitem [ref=e2860]:
+              - link "Disclaimer" [ref=e2861] [cursor=pointer]:
+                - /url: /legal/disclaimer/
+            - listitem [ref=e2862]:
+              - link "Careers" [ref=e2863] [cursor=pointer]:
+                - /url: /jobs/
+              - generic [ref=e2864]: We’re hiring!
+            - listitem [ref=e2865]:
+              - link "Sitemap" [ref=e2866] [cursor=pointer]:
+                - /url: /sitemap/currencies/
+        - generic [ref=e2867]:
+          - generic [ref=e2868]: Support
+          - list [ref=e2869]:
+            - listitem [ref=e2870]:
+              - link "Request Form" [ref=e2871] [cursor=pointer]:
+                - /url: https://support.coinmarketcap.com/hc/en-us/requests/new
+            - listitem [ref=e2872]:
+              - link "Contact Support" [ref=e2873] [cursor=pointer]:
+                - /url: https://support-chat.coinmarketcap.com/
+            - listitem [ref=e2874]:
+              - link "FAQ" [ref=e2875] [cursor=pointer]:
+                - /url: /faq/
+            - listitem [ref=e2876]:
+              - link "Glossary" [ref=e2877] [cursor=pointer]:
+                - /url: https://coinmarketcap.com/academy/glossary
+        - generic [ref=e2878]:
+          - generic [ref=e2879]: Socials
+          - list [ref=e2880]:
+            - listitem [ref=e2881]:
+              - link "X (Twitter)" [ref=e2882] [cursor=pointer]:
+                - /url: https://twitter.com/CoinMarketCap
+            - listitem [ref=e2883]:
+              - link "Community" [ref=e2884] [cursor=pointer]:
+                - /url: https://coinmarketcap.com/community/profile/CoinMarketCap/
+            - listitem [ref=e2885]:
+              - link "Telegram" [ref=e2886] [cursor=pointer]:
+                - /url: https://t.me/CoinMarketCapAnnouncements
+            - listitem [ref=e2887]:
+              - link "Telegram Bot" [ref=e2888] [cursor=pointer]:
+                - /url: /chatbot/
+            - listitem [ref=e2889]:
+              - link "Instagram" [ref=e2890] [cursor=pointer]:
+                - /url: https://www.instagram.com/coinmarketcap/
+            - listitem [ref=e2891]:
+              - link "Facebook" [ref=e2892] [cursor=pointer]:
+                - /url: https://www.facebook.com/CoinMarketCap
+            - listitem [ref=e2893]:
+              - link "Reddit" [ref=e2894] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/CoinMarketCap/
+            - listitem [ref=e2895]:
+              - link "LinkedIn" [ref=e2896] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/coinmarketcap/
+      - generic [ref=e2897]:
+        - generic [ref=e2898]: © 2026 CoinMarketCap. All rights reserved
+        - generic [ref=e2899]:
+          - link:
+            - /url: https://itunes.apple.com/app/coinmarketcap/id1282107098/?ls=1&mt=8
+          - link:
+            - /url: https://play.google.com/store/apps/details/?id=com.coinmarketcap.android&hl=en_US
+  - alert [ref=e2900]
